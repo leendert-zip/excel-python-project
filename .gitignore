@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.xlsx
+*.xlsm
+!oud-bestand.xlsx
+.DS_Store
+nul
