@@ -2,6 +2,7 @@ __pycache__/
 *.py[cod]
 *.xlsx
 *.xlsm
-!oud-bestand.xlsx
+*.xls
+*.csv
 .DS_Store
 nul
